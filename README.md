@@ -14,7 +14,7 @@ Patche un paquet `.wgt` de [StremCompat](https://github.com/Alexesmm/stremcompat
 ```sh
 python3 tools/fabriquer.py StremCompat-v4.9.3-Samsung.wgt -o construit/StremCompat-opti.wgt
 python3 tools/essais.py construit/StremCompat-opti.wgt
-aerotizen --tv 192.168.1.X install construit/StremCompat-opti.wgt --partner
+aerotizen --tv 192.168.1.X install construit/StremCompat-opti.wgt
 ```
 
 L'ensemble des scripts pour toute la télé est regroupé dans [tele-samsung-opti](https://github.com/glime32/tele-samsung-opti). MIT pour ces scripts ; StremCompat reste sous sa licence d'origine et n'est pas redistribué ici.

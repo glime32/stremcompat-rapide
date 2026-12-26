@@ -14,7 +14,7 @@ Patches a [StremCompat](https://github.com/Alexesmm/stremcompat-lg-webos) (v4.9.
 ```sh
 python3 tools/fabriquer.py StremCompat-v4.9.3-Samsung.wgt -o construit/StremCompat-opti.wgt
 python3 tools/essais.py construit/StremCompat-opti.wgt
-aerotizen --tv 192.168.1.X install construit/StremCompat-opti.wgt --partner
+aerotizen --tv 192.168.1.X install construit/StremCompat-opti.wgt
 ```
 
 The full set of TV optimization scripts lives in [tele-samsung-opti](https://github.com/glime32/tele-samsung-opti). MIT for these scripts; StremCompat keeps its own license and is not redistributed here.
