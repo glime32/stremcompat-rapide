@@ -21,4 +21,8 @@ with zipfile.ZipFile(p, "r") as z:
                 f = Path(td) / Path(name).name
                 f.write_bytes(z.read(name))
                 subprocess.run(["node", "--check", str(f)], check=True)
+    with tempfile.TemporaryDirectory() as td:
+        z.extractall(td, [n for n in z.namelist() if n.startswith("service/")])
+        subprocess.run(["node", str(Path(__file__).with_name("essai-abandons.js")),
+                        str(Path(td) / "service/server/proxy.js")], check=True)
 print(f"OK .wgt StremCompat ({p.stat().st_size:,} o)")
