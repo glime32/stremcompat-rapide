@@ -11,6 +11,8 @@ Patches a [StremCompat](https://github.com/Alexesmm/stremcompat-lg-webos) (v4.9.
 
 ## Usage
 
+**Download:** [latest release](https://github.com/glime32/stremcompat-rapide/releases/latest), ready to use.
+
 ```sh
 python3 tools/fabriquer.py StremCompat-v4.9.3-Samsung.wgt -o construit/StremCompat-opti.wgt
 python3 tools/essais.py construit/StremCompat-opti.wgt

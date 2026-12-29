@@ -11,6 +11,8 @@ Patche un paquet `.wgt` de [StremCompat](https://github.com/Alexesmm/stremcompat
 
 ## Utilisation
 
+**Télécharger :** [dernière version](https://github.com/glime32/stremcompat-rapide/releases/latest), prêt à servir.
+
 ```sh
 python3 tools/fabriquer.py StremCompat-v4.9.3-Samsung.wgt -o construit/StremCompat-opti.wgt
 python3 tools/essais.py construit/StremCompat-opti.wgt
